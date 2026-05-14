@@ -1,0 +1,21 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Codeslaps API Tests",
+    "version": "1.0.0"
+  },
+  "servers": [
+    { "url": "https://www.codeslaps.com" }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "operationId": "getHomepage",
+        "summary": "Check homepage is reachable",
+        "responses": {
+          "200": { "description": "Homepage loaded successfully" }
+        }
+      }
+    }
+  }
+}
